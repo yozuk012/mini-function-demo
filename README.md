@@ -2,7 +2,7 @@
 
 Aplikasi web interaktif berbasis **Next.js** dan **Tailwind CSS** untuk menguji dan mendemonstrasikan seluruh kumpulan fungsi utilitas dari repositori [mini-function](https://github.com/username/mini-function).
 
-🔗 **Live Demo:** [Lihat Aplikasi Demo](https://mini-function-demo-omega.vercel.app/)  
+🔗 **Live Demo:** [Lihat Aplikasi Demo](mini-func.demo.achmadaldino.my.id)  
 📦 **Repo Utama (Library / CLI):** [mini-function](https://github.com/username/mini-function)
 
 ---
