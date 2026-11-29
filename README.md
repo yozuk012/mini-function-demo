@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# mini-function-demo
 
-## Getting Started
+Aplikasi web interaktif berbasis **Next.js** dan **Tailwind CSS** untuk menguji dan mendemonstrasikan seluruh kumpulan fungsi utilitas dari repositori [mini-function](https://github.com/username/mini-function).
 
-First, run the development server:
+🔗 **Live Demo:** [Lihat Aplikasi Demo](https://url-demo-anda.vercel.app)  
+📦 **Repo Utama (Library / CLI):** [mini-function](https://github.com/username/mini-function)
+
+---
+
+## Cakupan Pengujian
+
+### 1. Tes 1 — Client-Side Utilities (`src/components/Tes1.js`)
+Menguji 9 modul yang berjalan langsung di browser:
+- **Format Currency (`format-currency.js`):** Format angka ke mata uang Rupiah beserta pengaturan desimal.
+- **Date & Time Ago (`format-date-indo.js`, `time-ago.js`):** Format tanggal Indonesia dan perhitungan waktu relatif.
+- **Slugify & Truncate (`slugify.js`, `truncate-text.js`):** Konversi teks ke slug URL dan pemotongan teks per karakter/kata.
+- **Random ID (`generate-random-id.js`):** Pembuatan ID acak dengan prefix, panjang kustom, timestamp, dan nama file unik.
+- **Sanitize Input (`sanitize-input.js`):** Deteksi serta pembersihan pola Script/XSS Injection, SQL Injection, dan URL berbahaya.
+- **Clean Object (`clean-object.js`):** Pembersihan properti `null`, `undefined`, string kosong, dan objek/array kosong bersarang.
+- **Form Validators (`validators.js`):** Validasi input form (wajib isi, email, password, angka, file upload) dengan umpan balik visual langsung.
+
+### 2. Tes 2 — Server-Side Image Conversion (`src/components/Tes2.js`)
+Menguji modul `convert-image.js` melalui API Route Next.js (`/api/convert-image`) menggunakan `sharp` untuk mengonversi gambar **PNG / JPG / JPEG** menjadi format **WEBP** secara langsung beserta perbandingan ukuran file dan tombol unduh.
+
+---
+
+## Menjalankan Secara Lokal
 
 ```bash
+git clone [https://github.com/username/mini-function-demo.git](https://github.com/username/mini-function-demo.git)
+cd mini-function-demo
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
